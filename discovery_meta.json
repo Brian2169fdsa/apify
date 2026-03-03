@@ -1,0 +1,36 @@
+{
+  "runs": [
+    {
+      "run_id": "Gv1NxOgMmSwwntrja",
+      "dataset_id": "0Axgd9EXE5nwHOJqj",
+      "metros": [
+        "New York, NY",
+        "Los Angeles, CA",
+        "Dallas, TX",
+        "Houston, TX"
+      ]
+    },
+    {
+      "run_id": "uqA8m2XCErGWgmn0y",
+      "dataset_id": "dNYRaodbLRw4z8HhW",
+      "metros": [
+        "Atlanta, GA",
+        "Chicago, IL",
+        "Seattle, WA",
+        "Phoenix, AZ"
+      ]
+    },
+    {
+      "run_id": "xxBZJTUuLpTzGR2dW",
+      "dataset_id": "TCtwQ6RzeOM7ato9B",
+      "metros": [
+        "Denver, CO",
+        "Washington, DC",
+        "Miami, FL",
+        "San Francisco, CA"
+      ]
+    }
+  ],
+  "total_raw_places": 683,
+  "total_cost": 6.047600000000001
+}

@@ -1,0 +1,21 @@
+{
+  "batches": [
+    {
+      "run_id": "BUHdWQsAEWu0SWe8h",
+      "dataset_id": "mAnpyAlybya8HaXFx",
+      "batch_num": 1
+    },
+    {
+      "run_id": "w873py2o4DFtUVi9G",
+      "dataset_id": "E6TS45v1SUpi9GznJ",
+      "batch_num": 2
+    },
+    {
+      "run_id": "ZNWBjiF6hqUvI5Wvm",
+      "dataset_id": "bmbTguG0t2LlGMChb",
+      "batch_num": 3
+    }
+  ],
+  "total_pages": 978,
+  "total_cost": 0.4849009554943542
+}
